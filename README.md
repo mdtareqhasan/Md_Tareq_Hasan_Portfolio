@@ -19,6 +19,12 @@ Colour is deliberately restrained: `#0a0a0b` base, `#f2f1ee` text, and a single 
 
 All content lives in [`src/data/portfolio.js`](src/data/portfolio.js) — edit that file, not the components.
 
+## Live
+
+**https://md-tareq-hasan-portfolio.vercel.app**
+
+The same site is linked from the [GitHub profile README](https://github.com/mdtareqhasan) — see `.github/profile/README.md`.
+
 ## Development
 
 ```bash

@@ -39,13 +39,16 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  /* Clip horizontal overflow on the root. Note: `overflow-x: clip` on <body>
+     would force the computed `overflow-y` to `hidden` (the two axes cannot
+     mix `clip` with `visible`), which silently kills page scrolling. */
+  overflow-x: clip;
 }
 
 body {
   background-color: var(--color-ink);
   color: var(--color-bone);
   font-family: var(--font-sans);
-  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-feature-settings: 'ss01', 'cv01';

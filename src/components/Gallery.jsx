@@ -16,10 +16,11 @@ export function Lightbox({ shots, index, onClose, onPrev, onNext }) {
       if (e.key === 'ArrowLeft') onPrev()
     }
     window.addEventListener('keydown', onKey)
+    const prevOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     return () => {
       window.removeEventListener('keydown', onKey)
-      document.body.style.overflow = ''
+      document.body.style.overflow = prevOverflow
     }
   }, [onClose, onNext, onPrev])
 
