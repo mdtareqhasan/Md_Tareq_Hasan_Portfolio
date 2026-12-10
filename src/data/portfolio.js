@@ -93,6 +93,16 @@ export const projects = [
       'Evidence-backed, non-hallucinated findings',
       'Self-hosted deployment under AGPL-3.0',
     ],
+    shots: [
+      { src: '/projects/artex-findings.webp', alt: 'ARTEX findings dashboard with evidence-backed vulnerability results' },
+      { src: '/projects/artex-graph.webp', alt: 'ARTEX attack graph visualisation' },
+      { src: '/projects/artex-agents.webp', alt: 'ARTEX agent orchestration panel' },
+      { src: '/projects/artex-traffic.webp', alt: 'ARTEX captured network traffic analysis' },
+      { src: '/projects/artex-sessions.webp', alt: 'ARTEX session manager' },
+      { src: '/projects/artex-tasks.webp', alt: 'ARTEX task queue' },
+      { src: '/projects/artex-intercept.webp', alt: 'ARTEX request interception view' },
+      { src: '/projects/artex-llm.webp', alt: 'ARTEX LLM reasoning trace' },
+    ],
   },
   {
     id: 'cou-bus-tracker',
@@ -103,6 +113,7 @@ export const projects = [
     featured: true,
     status: 'In Production',
     repo: 'https://github.com/mdtareqhasan/cou-bus-tracker-api',
+    live: 'https://admin.kubijatra.com',
     links: [
       { label: 'API', href: 'https://github.com/mdtareqhasan/cou-bus-tracker-api' },
       { label: 'Admin Panel', href: 'https://github.com/mdtareqhasan/cou_bus_tracker_admin_panel' },
@@ -120,6 +131,15 @@ export const projects = [
       'PostgreSQL 16 with Flyway schema migrations',
       'Docker Compose in dev & prod, Nginx with HTTPS on a VPS',
       'Cloudinary, SMTP email and Google sign-in integrations',
+    ],
+    shots: [
+      { src: '/projects/bus-admin-dashboard.webp', alt: 'CoU Bus Tracker admin dashboard showing live fleet statistics' },
+      { src: '/projects/bus-flutter-location.webp', alt: 'Flutter app live bus location tracking on a map', tall: true },
+      { src: '/projects/bus-admin-bus-list.webp', alt: 'Admin panel bus list and fleet management' },
+      { src: '/projects/bus-flutter-schedule.webp', alt: 'Flutter app bus schedule screen', tall: true },
+      { src: '/projects/bus-backend-architecture.webp', alt: 'Backend architecture diagram of the CoU Bus Tracker system' },
+      { src: '/projects/bus-container-diagram.webp', alt: 'Docker container deployment diagram' },
+      { src: '/projects/bus-flutter-home.webp', alt: 'Flutter app home screen with Bengali interface', tall: true },
     ],
   },
   {
@@ -141,6 +161,47 @@ export const projects = [
       'Doctor scheduling with conflict detection',
       'Analytics dashboard and BDT billing',
       'JWT auth spanning 6 distinct user roles',
+    ],
+    shots: [
+      { src: '/projects/hms-dashboard-dark.webp', alt: 'Medicare HMS analytics dashboard in dark mode' },
+      { src: '/projects/hms-doctors.webp', alt: 'Doctor directory and scheduling management' },
+      { src: '/projects/hms-curebot.webp', alt: 'CureBot AI assistant interface', tall: true },
+      { src: '/projects/hms-pharmacy.webp', alt: 'Pharmacy inventory management screen' },
+      { src: '/projects/hms-appointment.webp', alt: 'Appointment booking with conflict detection' },
+      { src: '/projects/hms-billing.webp', alt: 'Billing and invoice management in BDT' },
+    ],
+  },
+  {
+    id: 'space-ghosts',
+    name: 'Space Ghosts',
+    subtitle: 'Space Ghost',
+    kind: '3D Web · Education',
+    year: '2026',
+    featured: true,
+    status: 'Live',
+    repo: 'https://github.com/Team-Relic-Watchers/space-ghost',
+    live: 'https://space-ghosts.vercel.app',
+    links: [
+      { label: 'Live App', href: 'https://space-ghosts.vercel.app' },
+      { label: 'Demo Video', href: 'https://youtu.be/Xkt4cdaI0KE' },
+    ],
+    description:
+      'An immersive learning platform for NASA\'s abandoned space robots and rovers — fully in English and বাংলা, running entirely in the browser.',
+    long:
+      'Space Ghosts turns the stories of 17 NASA spacecraft into a journey. Children travel back through time, meet the machines left behind on the Moon, Mars and in deep space, and learn what really happened to each one — by reading, listening, playing and exploring. Built with React 19, TypeScript and Three.js, with no backend, no login and no tracking. The 3D Ranger 7 mission is rebuilt from real NASA data: LOLA DEM elevation, LRO WAC colour, and the actual sub-solar position on 31 July 1964.',
+    stack: ['React 19', 'TypeScript', 'Three.js', 'i18next', 'Web Speech API'],
+    highlights: [
+      '17 NASA spacecraft with 119 bilingual stories',
+      'Real NASA terrain, colour and sun position in 3D',
+      'English + বাংলা with 245 UI strings per locale',
+      'Microsoft TTS narration with a no-gibberish guarantee',
+      '170 quiz questions and a per-machine puzzle corner',
+    ],
+    shots: [
+      { src: '/projects/sg-ghosts.webp', alt: 'Space Ghosts campaign map showing all 17 NASA spacecraft' },
+      { src: '/projects/sg-home.webp', alt: 'Space Ghosts home screen with the Pandastein character' },
+      { src: '/projects/sg-puzzle.webp', alt: 'Puzzle corner for rebuilding a spacecraft jigsaw' },
+      { src: '/projects/sg-ranger7.webp', alt: 'Ranger 7 3D mission explorer' },
     ],
   },
   {
@@ -288,6 +349,17 @@ export const experience = [
       'Worked on model integration across Groq LLM and Google Gemini for assistant features in production apps.',
     ],
   },
+  {
+    role: 'Frontend & 3D Web',
+    org: 'Team Relic Watchers',
+    period: '2026 — Present',
+    current: true,
+    points: [
+      'Contributed to Space Ghosts, an immersive learning platform for NASA\'s abandoned spacecraft, live at space-ghosts.vercel.app.',
+      'Built features on a React 19 + TypeScript + Three.js stack running entirely in the browser with no backend.',
+      'Worked on bilingual English/বাংলা narration, 3D mission scenes and the interactive learning-game layer.',
+    ],
+  },
 ]
 
 export const education = [
@@ -330,6 +402,7 @@ export const timeline = [
   { year: '2025', event: 'CoU Bus Tracker shipped to production on a VPS' },
   { year: '2025', event: 'Started DSA & System Design bootcamp' },
   { year: '2026', event: 'ARTEX — AI autonomous penetration testing system' },
+  { year: '2026', event: 'Space Ghosts — 3D NASA learning platform, live on Vercel' },
   { year: '2026', event: 'HackFusion 2026 — Participant, Leading University' },
 ]
 

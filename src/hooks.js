@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 
 /** Reveal-on-scroll: adds `is-visible` once the element enters the viewport. */
 export function useReveal(options = {}) {
-  const { threshold = 0.12, rootMargin = '0px 0px -60px 0px' } = options
+  const { rootMargin = '0px 0px -60px 0px' } = options
   const ref = useRef(null)
 
   useEffect(() => {
@@ -21,12 +21,15 @@ export function useReveal(options = {}) {
           observer.unobserve(node)
         }
       },
-      { threshold, rootMargin }
+      // threshold 0 + a bottom rootMargin triggers as soon as the element
+      // crosses into view. A ratio threshold would never fire for elements
+      // taller than the viewport (e.g. the whole projects section on mobile).
+      { threshold: 0, rootMargin }
     )
 
     observer.observe(node)
     return () => observer.disconnect()
-  }, [threshold, rootMargin])
+  }, [rootMargin])
 
   return ref
 }

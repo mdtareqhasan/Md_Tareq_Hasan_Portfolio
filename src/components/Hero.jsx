@@ -43,7 +43,7 @@ function BootSequence() {
 }
 
 export default function Hero() {
-  const ref = useReveal({ threshold: 0.05 })
+  const ref = useReveal()
 
   return (
     <section id="top" className="relative overflow-hidden px-5 pb-20 pt-28 sm:px-8 sm:pb-28 sm:pt-36">
