@@ -1,0 +1,367 @@
+export const profile = {
+  name: 'Md. Tareq Hasan',
+  shortName: 'Tareq',
+  role: 'Backend Developer',
+  tagline: 'Java & Spring Boot · Docker & VPS Deployment',
+  location: 'Comilla, Bangladesh',
+  email: 'hasantareqoishi@gmail.com',
+  github: 'https://github.com/mdtareqhasan',
+  linkedin: 'https://linkedin.com/in/md-tareq-hasan',
+  available: true,
+  availabilityNote: 'Open to internships, part-time roles & collaboration',
+  summary:
+    'CSE student at Comilla University focused on backend engineering. I build secure, scalable REST APIs with Java 21 & Spring Boot 3, and I have deployed a live production system end-to-end — Docker, PostgreSQL, Nginx and HTTPS on a VPS. I also build mobile (Flutter) and web (React) clients, and practise DSA & System Design daily.',
+}
+
+export const terminalLines = [
+  { prompt: '$', text: 'whoami', out: 'tareq@comilla — backend developer' },
+  { prompt: '$', text: 'cat stack.yaml', out: 'java 21 · spring boot 3 · postgres 16 · docker' },
+  { prompt: '$', text: 'systemctl status production', out: '● active (running) — deployed on VPS' },
+]
+
+export const stats = [
+  { value: '21+', label: 'Repositories' },
+  { value: '4', label: 'Role tiers' },
+  { value: '1', label: 'Prod system' },
+  { value: '3.54', label: 'CGPA / 4.00' },
+]
+
+export const skills = [
+  {
+    group: 'Backend',
+    key: 'backend',
+    items: ['Java 21', 'Spring Boot 3', 'Spring Security', 'REST APIs', 'JPA / Hibernate', 'JWT Auth', 'OAuth2', 'Bean Validation'],
+  },
+  {
+    group: 'Database',
+    key: 'database',
+    items: ['PostgreSQL 16', 'MySQL 8', 'Flyway', 'Firebase', 'Redis'],
+  },
+  {
+    group: 'DevOps & Deploy',
+    key: 'devops',
+    items: ['Docker', 'Docker Compose', 'Nginx', 'Linux VPS', 'HTTPS / TLS', 'Maven', 'GitHub Actions'],
+  },
+  {
+    group: 'Frontend & Mobile',
+    key: 'frontend',
+    items: ['Flutter', 'Dart', 'React 18', 'TypeScript', 'Tailwind CSS', 'HTML / CSS', 'Thymeleaf'],
+  },
+  {
+    group: 'Languages',
+    key: 'languages',
+    items: ['Java', 'C', 'C++', 'Dart', 'TypeScript', 'JavaScript', 'Python', 'SQL'],
+  },
+  {
+    group: 'Fundamentals',
+    key: 'fundamentals',
+    items: ['DSA', 'System Design', 'OOP', 'DBMS', 'Operating Systems', 'Computer Networks'],
+  },
+]
+
+export const tools = [
+  'Git & GitHub',
+  'IntelliJ IDEA',
+  'Android Studio',
+  'Postman',
+  'Swagger / OpenAPI',
+  'Cloudinary',
+  'AWS',
+  'Vercel',
+  'Maven',
+  'MySQL Workbench',
+  'Figma',
+]
+
+export const projects = [
+  {
+    id: 'artex',
+    name: 'ARTEX',
+    kind: 'AI Security',
+    year: '2026',
+    featured: true,
+    status: 'Active',
+    repo: 'https://github.com/mdtareqhasan/ARTEX',
+    description:
+      'AI autonomous penetration testing system — self-hosted, model-agnostic, and built around evidence-backed findings rather than hallucinated output.',
+    long:
+      'ARTEX runs autonomous reconnaissance and vulnerability analysis against authorised targets, grounding every finding in collected evidence. The system is fully self-hosted and model-agnostic, so the reasoning backend can be swapped without touching the orchestration layer. It is a community continuation of the upstream Autumn-27/ARTEX project, released under AGPL-3.0.',
+    stack: ['Go', 'Python', 'LLM', 'Docker', 'Linux'],
+    highlights: [
+      'Autonomous recon-to-exploitation pipeline',
+      'Model-agnostic orchestration layer',
+      'Evidence-backed, non-hallucinated findings',
+      'Self-hosted deployment under AGPL-3.0',
+    ],
+  },
+  {
+    id: 'cou-bus-tracker',
+    name: 'CoU Bus Tracker',
+    subtitle: 'CoU Jatra',
+    kind: 'Full-Stack Platform',
+    year: '2025 — Live',
+    featured: true,
+    status: 'In Production',
+    repo: 'https://github.com/mdtareqhasan/cou-bus-tracker-api',
+    links: [
+      { label: 'API', href: 'https://github.com/mdtareqhasan/cou-bus-tracker-api' },
+      { label: 'Admin Panel', href: 'https://github.com/mdtareqhasan/cou_bus_tracker_admin_panel' },
+      { label: 'Super Admin', href: 'https://github.com/mdtareqhasan/cou-bus-tracker-super-admin' },
+      { label: 'Flutter App', href: 'https://github.com/mdtareqhasan/CoU_Bus_Tracker_Flutter' },
+    ],
+    description:
+      'Real-time bus tracking and transport management for students, teachers and staff at Comilla University — deployed in production.',
+    long:
+      'A complete transport platform covering live bus location, seat allocation, schedules and notices. The Spring Boot 3 API (Java 21) layers Spring Security, JPA, Bean Validation and OpenAPI docs over a PostgreSQL 16 database with Flyway-managed migrations. Clients are a Bengali-first Flutter app (Dart + Riverpod) and a React + Vite admin panel, with the whole stack running in Docker Compose behind Nginx with custom subdomains and HTTPS on a VPS.',
+    stack: ['Java 21', 'Spring Boot 3', 'PostgreSQL', 'Flutter', 'React', 'Docker', 'Nginx'],
+    highlights: [
+      'JWT + role-based access — student, teacher, admin, super admin',
+      'Phone OTP verification via BulkSMSBD',
+      'PostgreSQL 16 with Flyway schema migrations',
+      'Docker Compose in dev & prod, Nginx with HTTPS on a VPS',
+      'Cloudinary, SMTP email and Google sign-in integrations',
+    ],
+  },
+  {
+    id: 'medicare-hms',
+    name: 'Medicare HMS',
+    subtitle: 'Hospital Management System',
+    kind: 'Full-Stack · AI',
+    year: '2025',
+    featured: true,
+    status: 'Shipped',
+    repo: 'https://github.com/mdtareqhasan/Medicare_HMS',
+    description:
+      'Hospital management covering patients, doctors, appointments, prescriptions, lab tests, pharmacy and billing in one platform.',
+    long:
+      'Medicare HMS is a production-ready full-stack hospital management system. The React 18 + TypeScript frontend talks to a Spring Boot 3.2 (Java 17) backend over MySQL 8. It includes a scheduling engine with doctor conflict detection, an analytics dashboard, JWT authentication across 6 user roles, and "CureBot" — an AI assistant powered by Groq LLM handling medical FAQs, appointment guidance and lab-result explanations.',
+    stack: ['React 18', 'TypeScript', 'Spring Boot 3.2', 'MySQL 8', 'Groq AI', 'Tailwind'],
+    highlights: [
+      'CureBot AI assistant powered by the Groq LLM',
+      'Doctor scheduling with conflict detection',
+      'Analytics dashboard and BDT billing',
+      'JWT auth spanning 6 distinct user roles',
+    ],
+  },
+  {
+    id: 'scm',
+    name: 'Smart Contact Manager',
+    subtitle: 'SCM 2.0',
+    kind: 'Full-Stack Web',
+    year: '2024',
+    featured: false,
+    status: 'Shipped',
+    repo: 'https://github.com/mdtareqhasan/scm2.0',
+    description:
+      'Cloud-based contact management built with Spring Boot and Tailwind CSS — photo uploads, social links, search and secure auth.',
+    long:
+      'A modern contact management application with email signup and verification links, Google and GitHub social login via OAuth2, contact photo uploads to AWS/Cloudinary, email sending with attachments, Excel export, search, pagination and favourites.',
+    stack: ['Java', 'Spring Boot', 'MySQL', 'Thymeleaf', 'Tailwind CSS', 'OAuth2', 'AWS'],
+    highlights: [
+      'OAuth2 social login — Google & GitHub',
+      'Contact photo uploads via AWS / Cloudinary',
+      'Email with attachments, Excel export, search & pagination',
+    ],
+  },
+  {
+    id: 'seat-allocation',
+    name: 'CoU Bus Seat Allocation',
+    kind: 'Team Project',
+    year: '2025',
+    featured: false,
+    status: 'Shipped',
+    repo: 'https://github.com/mdtareqhasan/CoU-BUS-Seat-Allocation',
+    links: [
+      { label: 'Team Repo', href: 'https://github.com/mdtareqhasan/CoU-Bus-Seat-Allocation-System-Group-04-' },
+    ],
+    description:
+      'Group project automating campus bus seat assignment with a Java Spring Boot service and a dedicated Flutter client.',
+    long:
+      'Built as a four-member team project, this system handles seat reservation logic for campus bus routes, exposing a Spring Boot API consumed by a Flutter application for students to claim and manage their seats.',
+    stack: ['Java', 'Spring Boot', 'Flutter', 'MySQL'],
+    highlights: ['Seat reservation & assignment logic', 'Group of 4 collaboration', 'Flutter + Spring Boot stack'],
+  },
+  {
+    id: 'gemini-security-labs',
+    name: 'Gemini Security Labs',
+    kind: 'Agent Security',
+    year: '2026',
+    featured: false,
+    status: 'Practice',
+    repo: 'https://github.com/mdtareqhasan/gemini-security-labs',
+    links: [
+      { label: 'Personal Fork', href: 'https://github.com/mdtareqhasan/gemini-security-labs-for-myself' },
+    ],
+    description:
+      'Agent security practice lab — hands-on labs for probing prompt injection, tool misuse and agentic failure modes.',
+    long:
+      'A structured practice environment for agent security. Each lab isolates a distinct class of agent failure — prompt injection, tool misuse, and other autonomous-agent failure modes — and works through the exploitation and mitigation for each.',
+    stack: ['Python', 'Agents', 'LLM Security', 'Docker'],
+    highlights: ['Prompt injection & tool misuse labs', 'Isolated agent failure modes', 'Exploit and mitigation walkthroughs'],
+  },
+  {
+    id: 'crud-cicd',
+    name: 'CRUD App · CI/CD',
+    kind: 'DevOps',
+    year: '2025',
+    featured: false,
+    status: 'Shipped',
+    repo: 'https://github.com/mdtareqhasan/crud-app-cicd',
+    description:
+      'Full-stack CRUD application wired end-to-end with a GitHub Actions CI/CD pipeline for automated build and deployment.',
+    long:
+      'A full-stack CRUD application with a complete CI/CD pipeline on GitHub Actions — automated builds, quality gates and deployment steps defined declaratively in the workflow.',
+    stack: ['Java', 'Spring Boot', 'GitHub Actions', 'Docker'],
+    highlights: ['Automated build & deploy pipeline', 'Declarative GitHub Actions workflows'],
+  },
+  {
+    id: 'dsa-bootcamp',
+    name: 'DSA Bootcamp — Java',
+    kind: 'Learning',
+    year: '2025',
+    featured: false,
+    status: 'Ongoing',
+    repo: 'https://github.com/mdtareqhasan/DSA-Bootcamp-Java',
+    description:
+      'Code samples, assignments and notes from a Java data structures & algorithms plus interview-preparation bootcamp.',
+    long:
+      'Ongoing study notes and solutions from the WeMakeDevs Java DSA and interview preparation bootcamp — covering core data structures, algorithmic patterns and interview problem solving.',
+    stack: ['Java', 'Algorithms', 'Data Structures'],
+    highlights: ['Core DSA patterns and solutions', 'Interview preparation notes', 'Daily practice habit'],
+  },
+  {
+    id: 'neetcode',
+    name: 'NeetCode Submissions',
+    kind: 'Practice',
+    year: '2025',
+    featured: false,
+    status: 'Ongoing',
+    repo: 'https://github.com/mdtareqhasan/neetcode-submissions',
+    description:
+      'My NeetCode.io problem submissions — structured, repeated problem-solving across the full curated question set.',
+    long:
+      'A running collection of NeetCode.io solutions, used as the daily practice backbone behind consistent DSA and interview readiness.',
+    stack: ['Java', 'Algorithms'],
+    highlights: ['Curated DSA question set', 'Consistent daily submissions'],
+  },
+  {
+    id: 'poridhi-lab',
+    name: 'Poridhi Labs',
+    kind: 'Learning',
+    year: '2025',
+    featured: false,
+    status: 'Ongoing',
+    repo: 'https://github.com/mdtareqhasan/poridhi-lab',
+    links: [{ label: 'GitHub Actions Lab', href: 'https://github.com/mdtareqhasan/github-actions-lab' }],
+    description:
+      'All labs from Poridhi.io — hands-on community labs covering backend, DevOps and tooling fundamentals.',
+    long:
+      'A consolidated repository of every Poridhi.io lab I have worked through, spanning backend services, GitHub Actions and DevOps tooling.',
+    stack: ['Java', 'Docker', 'GitHub Actions'],
+    highlights: ['Backend & DevOps labs', 'GitHub Actions practice'],
+  },
+]
+
+export const experience = [
+  {
+    role: 'Backend Developer',
+    org: 'Independent / Academic Projects',
+    period: '2024 — Present',
+    current: true,
+    points: [
+      'Designed and shipped a live production transport platform serving students, teachers and staff at Comilla University.',
+      'Built secure REST APIs with Java 21, Spring Boot 3, Spring Security, JPA/Hibernate and Bean Validation.',
+      'Owned the full deployment path — Docker, Docker Compose, Nginx reverse proxy, TLS and a Linux VPS.',
+      'Designed JWT + role-based access covering student, teacher, admin and super-admin tiers with phone OTP verification.',
+      'Managed PostgreSQL 16 with Flyway migrations and built an OpenAPI-documented backend for mobile and web clients.',
+      'Integrated Cloudinary media handling, BulkSMSBD OTP delivery, SMTP email and Google sign-in.',
+    ],
+  },
+  {
+    role: 'AI & Security Engineering',
+    org: 'Self-Directed Projects',
+    period: '2025 — Present',
+    current: true,
+    points: [
+      'Contributed to ARTEX, an AI autonomous penetration testing system — self-hosted and model-agnostic by design.',
+      'Built an agent security practice lab probing prompt injection, tool misuse and autonomous-agent failure modes.',
+      'Worked on model integration across Groq LLM and Google Gemini for assistant features in production apps.',
+    ],
+  },
+]
+
+export const education = [
+  {
+    degree: 'B.Sc. in Computer Science & Engineering',
+    org: 'Comilla University',
+    period: '2023 — 2027',
+    running: true,
+    detail: 'CGPA 3.54 / 4.00',
+    note: 'Currently running. Coursework spans algorithms, systems, databases and software engineering fundamentals.',
+  },
+]
+
+export const achievements = [
+  {
+    title: 'Shipped a live production system',
+    detail:
+      'Deployed CoU Bus Tracker on a VPS with Docker, Nginx, PostgreSQL and HTTPS — running for real users, not a demo.',
+  },
+  {
+    title: 'HackFusion 2026 — Participant',
+    detail: 'Leading University, Sylhet. Competed in a multi-team national hackathon.',
+  },
+  {
+    title: 'System Design notes',
+    detail:
+      'Written notes covering scalability, the CAP theorem, microservices and distributed systems fundamentals.',
+  },
+  {
+    title: 'Daily DSA practice',
+    detail:
+      'Actively practising DSA and system design daily across NeetCode and a dedicated Java interview bootcamp.',
+  },
+]
+
+export const timeline = [
+  { year: '2023', event: 'Started B.Sc. CSE at Comilla University' },
+  { year: '2024', event: 'Built Smart Contact Manager — first full-stack Spring Boot app' },
+  { year: '2025', event: 'Medicare HMS — full-stack hospital platform with AI assistant' },
+  { year: '2025', event: 'CoU Bus Tracker shipped to production on a VPS' },
+  { year: '2025', event: 'Started DSA & System Design bootcamp' },
+  { year: '2026', event: 'ARTEX — AI autonomous penetration testing system' },
+  { year: '2026', event: 'HackFusion 2026 — Participant, Leading University' },
+]
+
+export const marqueeItems = [
+  'Java 21',
+  'Spring Boot 3',
+  'PostgreSQL',
+  'Docker',
+  'Nginx',
+  'Kubernetes-ready',
+  'MySQL',
+  'Flyway',
+  'JWT',
+  'OAuth2',
+  'Redis',
+  'REST APIs',
+  'Flutter',
+  'React',
+  'TypeScript',
+  'Tailwind CSS',
+  'AWS',
+  'Linux',
+  'Maven',
+  'Microservices',
+  'System Design',
+  'DSA',
+]
+
+export const nav = [
+  { id: 'about', label: 'About', cmd: 'cat about.md' },
+  { id: 'skills', label: 'Skills', cmd: 'ls ./skills' },
+  { id: 'projects', label: 'Projects', cmd: 'ls ./projects' },
+  { id: 'experience', label: 'Experience', cmd: 'cat experience.md' },
+  { id: 'contact', label: 'Contact', cmd: './contact.sh' },
+]
